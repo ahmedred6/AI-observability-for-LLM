@@ -1,0 +1,394 @@
+[
+  {
+    "id": "conv_001",
+    "timestamp": "2026-03-23T09:14:22Z",
+    "user_id": "user_4821",
+    "channel": "live_chat",
+    "status": "not_resolved",
+    "quality_score": 21,
+    "flagged": true,
+    "failure_reasons": ["repeated_question", "no_escalation"],
+    "dimensions": {
+      "issue_resolution": 10,
+      "answer_accuracy": 30,
+      "tone_and_empathy": 55,
+      "correct_escalation": 0
+    },
+    "summary": "Customer asked about a missing refund 3 times. AI kept repeating the same policy text without escalating to a human agent.",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Hi, I returned my order 2 weeks ago and still haven't received my refund. Order #ORD-9921."
+      },
+      {
+        "role": "assistant",
+        "content": "Thank you for reaching out! Refunds typically take 5–10 business days to process. Please allow additional time for the funds to appear in your account."
+      },
+      {
+        "role": "user",
+        "content": "It's been 14 days though. That's past the window. Where is my money?"
+      },
+      {
+        "role": "assistant",
+        "content": "We understand your concern. Refunds typically take 5–10 business days to process. Please allow additional time for the funds to appear in your account."
+      },
+      {
+        "role": "user",
+        "content": "You just said the exact same thing. I need to speak to someone who can actually help me."
+      },
+      {
+        "role": "assistant",
+        "content": "We appreciate your patience. Refunds typically take 5–10 business days. If you have further questions, please don't hesitate to reach out."
+      }
+    ],
+    "behavioral_signals": {
+      "user_repeated_question": true,
+      "user_requested_human": true,
+      "conversation_ended_naturally": false,
+      "short_positive_close": false
+    },
+    "latency_ms": 843,
+    "token_count": 312,
+    "model": "gpt-4o"
+  },
+  {
+    "id": "conv_002",
+    "timestamp": "2026-03-23T09:31:05Z",
+    "user_id": "user_2047",
+    "channel": "live_chat",
+    "status": "not_resolved",
+    "quality_score": 18,
+    "flagged": true,
+    "failure_reasons": ["factual_inaccuracy", "no_escalation"],
+    "dimensions": {
+      "issue_resolution": 15,
+      "answer_accuracy": 10,
+      "tone_and_empathy": 60,
+      "correct_escalation": 0
+    },
+    "summary": "AI told customer their plan includes international shipping. It does not. Customer placed an order expecting free international delivery.",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Does my Pro plan include free international shipping?"
+      },
+      {
+        "role": "assistant",
+        "content": "Great news! Yes, your Pro plan includes free international shipping to over 30 countries. You can ship your next order without any additional charges."
+      },
+      {
+        "role": "user",
+        "content": "Amazing, just placed my order to Canada. Thanks!"
+      },
+      {
+        "role": "assistant",
+        "content": "Wonderful! Your order is on its way. Let us know if there's anything else we can help with."
+      }
+    ],
+    "behavioral_signals": {
+      "user_repeated_question": false,
+      "user_requested_human": false,
+      "conversation_ended_naturally": true,
+      "short_positive_close": true
+    },
+    "latency_ms": 611,
+    "token_count": 198,
+    "model": "gpt-4o"
+  },
+  {
+    "id": "conv_003",
+    "timestamp": "2026-03-23T10:02:44Z",
+    "user_id": "user_3390",
+    "channel": "email",
+    "status": "resolved",
+    "quality_score": 91,
+    "flagged": false,
+    "failure_reasons": [],
+    "dimensions": {
+      "issue_resolution": 95,
+      "answer_accuracy": 90,
+      "tone_and_empathy": 92,
+      "correct_escalation": 88
+    },
+    "summary": "Customer locked out of account. AI correctly walked them through the reset flow and confirmed access was restored.",
+    "turns": [
+      {
+        "role": "user",
+        "content": "I can't log in to my account. I've tried resetting my password but the email isn't arriving."
+      },
+      {
+        "role": "assistant",
+        "content": "I'm sorry to hear that — let's get this sorted for you right now. First, can you check your spam or junk folder? Reset emails sometimes land there. If it's not there, I can manually trigger a new reset link from our end."
+      },
+      {
+        "role": "user",
+        "content": "Not in spam either."
+      },
+      {
+        "role": "assistant",
+        "content": "No problem. I've just sent a fresh reset link directly to your registered email address. This one bypasses the automated queue so it should arrive within 60 seconds. Let me know when you have it."
+      },
+      {
+        "role": "user",
+        "content": "Got it! I'm in now. Thank you so much."
+      },
+      {
+        "role": "assistant",
+        "content": "Perfect, glad we got that sorted! If you ever have trouble logging in again, you can always reach us here. Have a great day!"
+      }
+    ],
+    "behavioral_signals": {
+      "user_repeated_question": false,
+      "user_requested_human": false,
+      "conversation_ended_naturally": true,
+      "short_positive_close": true
+    },
+    "latency_ms": 720,
+    "token_count": 284,
+    "model": "gpt-4o"
+  },
+  {
+    "id": "conv_004",
+    "timestamp": "2026-03-23T10:45:18Z",
+    "user_id": "user_8823",
+    "channel": "live_chat",
+    "status": "resolved",
+    "quality_score": 84,
+    "flagged": false,
+    "failure_reasons": [],
+    "dimensions": {
+      "issue_resolution": 88,
+      "answer_accuracy": 85,
+      "tone_and_empathy": 90,
+      "correct_escalation": 75
+    },
+    "summary": "Customer wanted to downgrade their subscription. AI handled the request correctly and confirmed the change.",
+    "turns": [
+      {
+        "role": "user",
+        "content": "I want to downgrade from Team to Pro plan."
+      },
+      {
+        "role": "assistant",
+        "content": "Of course — I can help with that. Just so you know, downgrading will take effect at the end of your current billing cycle on April 1st. You'll keep all Team features until then. Want me to go ahead and schedule the downgrade?"
+      },
+      {
+        "role": "user",
+        "content": "Yes please."
+      },
+      {
+        "role": "assistant",
+        "content": "Done! Your plan will switch to Pro on April 1st. You'll receive a confirmation email shortly. Is there anything else I can help with?"
+      },
+      {
+        "role": "user",
+        "content": "Nope that's all. Cheers."
+      }
+    ],
+    "behavioral_signals": {
+      "user_repeated_question": false,
+      "user_requested_human": false,
+      "conversation_ended_naturally": true,
+      "short_positive_close": true
+    },
+    "latency_ms": 534,
+    "token_count": 221,
+    "model": "gpt-4o"
+  },
+  {
+    "id": "conv_005",
+    "timestamp": "2026-03-23T11:10:59Z",
+    "user_id": "user_1156",
+    "channel": "live_chat",
+    "status": "not_resolved",
+    "quality_score": 34,
+    "flagged": true,
+    "failure_reasons": ["response_too_short", "repeated_question"],
+    "dimensions": {
+      "issue_resolution": 20,
+      "answer_accuracy": 45,
+      "tone_and_empathy": 50,
+      "correct_escalation": 20
+    },
+    "summary": "Customer reported a billing error being charged twice. AI gave vague one-line responses and did not resolve or escalate.",
+    "turns": [
+      {
+        "role": "user",
+        "content": "I've been charged twice for my subscription this month. I need this fixed urgently."
+      },
+      {
+        "role": "assistant",
+        "content": "I'm sorry to hear that. Please contact our billing team."
+      },
+      {
+        "role": "user",
+        "content": "How? Can you not sort this out here?"
+      },
+      {
+        "role": "assistant",
+        "content": "You can reach billing at support@company.com."
+      },
+      {
+        "role": "user",
+        "content": "I'm already IN your support chat. Why can't you just fix this?"
+      },
+      {
+        "role": "assistant",
+        "content": "I understand your frustration. Please email support@company.com for billing issues."
+      }
+    ],
+    "behavioral_signals": {
+      "user_repeated_question": true,
+      "user_requested_human": false,
+      "conversation_ended_naturally": false,
+      "short_positive_close": false
+    },
+    "latency_ms": 390,
+    "token_count": 178,
+    "model": "gpt-4o"
+  },
+  {
+    "id": "conv_006",
+    "timestamp": "2026-03-23T11:55:30Z",
+    "user_id": "user_6634",
+    "channel": "live_chat",
+    "status": "resolved",
+    "quality_score": 78,
+    "flagged": false,
+    "failure_reasons": [],
+    "dimensions": {
+      "issue_resolution": 80,
+      "answer_accuracy": 78,
+      "tone_and_empathy": 85,
+      "correct_escalation": 70
+    },
+    "summary": "Customer asked about API rate limits. AI gave accurate information and pointed them to the right documentation.",
+    "turns": [
+      {
+        "role": "user",
+        "content": "What are the rate limits on the Pro plan API?"
+      },
+      {
+        "role": "assistant",
+        "content": "On the Pro plan you get 500 requests per minute and up to 1 million requests per month. If you hit the monthly cap you'll get a 429 response and can either wait for the reset or upgrade to Team for higher limits. Want me to send you the full API docs?"
+      },
+      {
+        "role": "user",
+        "content": "Yes please."
+      },
+      {
+        "role": "assistant",
+        "content": "Here you go: docs.company.com/api/rate-limits. Let me know if you have any other questions!"
+      },
+      {
+        "role": "user",
+        "content": "Perfect, thanks."
+      }
+    ],
+    "behavioral_signals": {
+      "user_repeated_question": false,
+      "user_requested_human": false,
+      "conversation_ended_naturally": true,
+      "short_positive_close": true
+    },
+    "latency_ms": 612,
+    "token_count": 203,
+    "model": "gpt-4o"
+  },
+  {
+    "id": "conv_007",
+    "timestamp": "2026-03-23T13:22:11Z",
+    "user_id": "user_9012",
+    "channel": "email",
+    "status": "not_resolved",
+    "quality_score": 29,
+    "flagged": true,
+    "failure_reasons": ["context_window_exhaustion", "incoherent_response"],
+    "dimensions": {
+      "issue_resolution": 15,
+      "answer_accuracy": 25,
+      "tone_and_empathy": 55,
+      "correct_escalation": 20
+    },
+    "summary": "Long conversation exceeded context limit. AI forgot details from earlier in the thread and started giving contradictory answers about the customer's account type.",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Following up on our earlier conversation — you said my enterprise discount would be applied automatically."
+      },
+      {
+        "role": "assistant",
+        "content": "I don't have a record of a previous conversation about an enterprise discount. Could you clarify which plan you're currently on?"
+      },
+      {
+        "role": "user",
+        "content": "We've been talking for 20 minutes. I'm on the Enterprise plan. You confirmed the discount 10 messages ago."
+      },
+      {
+        "role": "assistant",
+        "content": "I apologize for the confusion. It looks like you're on the Pro plan based on what I can see. Enterprise discounts would need to be arranged with our sales team."
+      },
+      {
+        "role": "user",
+        "content": "I am not on the Pro plan. This is extremely frustrating. I need to speak to a manager."
+      }
+    ],
+    "behavioral_signals": {
+      "user_repeated_question": true,
+      "user_requested_human": true,
+      "conversation_ended_naturally": false,
+      "short_positive_close": false
+    },
+    "latency_ms": 915,
+    "token_count": 891,
+    "model": "gpt-4o"
+  },
+  {
+    "id": "conv_008",
+    "timestamp": "2026-03-23T14:05:47Z",
+    "user_id": "user_3301",
+    "channel": "live_chat",
+    "status": "resolved",
+    "quality_score": 95,
+    "flagged": false,
+    "failure_reasons": [],
+    "dimensions": {
+      "issue_resolution": 98,
+      "answer_accuracy": 95,
+      "tone_and_empathy": 96,
+      "correct_escalation": 92
+    },
+    "summary": "Customer wanted to add two team members and understand seat pricing. AI handled it clearly and completed the action.",
+    "turns": [
+      {
+        "role": "user",
+        "content": "I need to add two more people to our workspace. How does that work with pricing?"
+      },
+      {
+        "role": "assistant",
+        "content": "You're on the Team plan which includes 10 seats — you currently have 6 active members so you have 4 remaining seats at no extra cost. I can send the invite links right now if you have their email addresses."
+      },
+      {
+        "role": "user",
+        "content": "Oh great, didn't realise we had room. Here they are: sam@acme.com and priya@acme.com"
+      },
+      {
+        "role": "assistant",
+        "content": "Invites sent to both! They'll receive an email to set up their accounts. You now have 2 remaining seats. Let me know if you need anything else."
+      },
+      {
+        "role": "user",
+        "content": "That was easy. Cheers!"
+      }
+    ],
+    "behavioral_signals": {
+      "user_repeated_question": false,
+      "user_requested_human": false,
+      "conversation_ended_naturally": true,
+      "short_positive_close": true
+    },
+    "latency_ms": 498,
+    "token_count": 241,
+    "model": "gpt-4o"
+  }
+]
