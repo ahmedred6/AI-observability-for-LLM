@@ -1,0 +1,53 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "PulseTrace",
+  "description": "Unified trace schema for Pulse. Covers both conversational LLM calls and agentic tool-call spans.",
+  "type": "object",
+  "required": ["trace_id", "customer_id", "trace_type", "timestamp", "sdk_version"],
+  "properties": {
+
+    "trace_id":    { "type": "string", "format": "uuid" },
+    "customer_id": { "type": "string" },
+    "session_id":  { "type": ["string", "null"], "description": "Groups turns in one conversation. Optional." },
+    "agent_run_id":{ "type": ["string", "null"], "description": "Groups tool-call spans in one agent execution. Null for llm_call traces." },
+    "trace_type":  { "type": "string", "enum": ["llm_call", "tool_call"] },
+    "timestamp":   { "type": "string", "format": "date-time" },
+    "sdk_version": { "type": "string" },
+
+    "llm_call": {
+      "type": ["object", "null"],
+      "description": "Present when trace_type is llm_call. Null otherwise.",
+      "properties": {
+        "endpoint_url":  { "type": "string", "format": "uri" },
+        "request_body":  { "type": "object" },
+        "response_body": { "type": "object" },
+        "latency_ms":    { "type": "integer", "minimum": 0 },
+        "status_code":   { "type": "integer" },
+        "error":         { "type": ["string", "null"] },
+        "tokens": {
+          "type": ["object", "null"],
+          "properties": {
+            "prompt":     { "type": ["integer", "null"] },
+            "completion": { "type": ["integer", "null"] },
+            "total":      { "type": ["integer", "null"] }
+          }
+        }
+      },
+      "required": ["endpoint_url", "request_body", "response_body", "latency_ms", "status_code"]
+    },
+
+    "tool_call": {
+      "type": ["object", "null"],
+      "description": "Present when trace_type is tool_call. Null otherwise. Phase 2+.",
+      "properties": {
+        "step_index":  { "type": "integer", "minimum": 0 },
+        "tool_name":   { "type": "string" },
+        "tool_input":  { "type": "object" },
+        "tool_output": { "type": "object" },
+        "latency_ms":  { "type": "integer", "minimum": 0 },
+        "error":       { "type": ["string", "null"] }
+      },
+      "required": ["step_index", "tool_name", "tool_input", "tool_output", "latency_ms"]
+    }
+  }
+}
